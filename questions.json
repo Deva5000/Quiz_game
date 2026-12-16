@@ -1,0 +1,67 @@
+[
+  {
+    "question": "Which data type is mutable in Python?",
+    "options": ["Tuple", "String", "List", "Integer"],
+    "answer": "List"
+  },
+  {
+    "question": "Which method is used to add an element to a list?",
+    "options": ["add()", "append()", "insertEnd()", "push()"],
+    "answer": "append()"
+  },
+  {
+    "question": "What is the full form of DBMS?",
+    "options": [
+      "Database Management System",
+      "Data Backup Management System",
+      "Digital Base Management System",
+      "Database Machine System"
+    ],
+    "answer": "Database Management System"
+  },
+  {
+    "question": "Which protocol is used to browse websites securely?",
+    "options": ["HTTP", "FTP", "HTTPS", "SMTP"],
+    "answer": "HTTPS"
+  },
+  {
+    "question": "Which data structure follows LIFO?",
+    "options": ["Queue", "Stack", "Array", "Linked List"],
+    "answer": "Stack"
+  },
+  {
+    "question": "Which algorithm is used to find the shortest path in a weighted graph with non-negative edges?",
+    "options": ["Bubble Sort", "Dijkstra's Algorithm", "Linear Search", "Merge Sort"],
+    "answer": "Dijkstra's Algorithm"
+  },
+  {
+    "question": "Which library is commonly used for data analysis in Python?",
+    "options": ["Pandas", "Turtle", "Random", "OS"],
+    "answer": "Pandas"
+  },
+  {
+    "question": "What is the full form of AI?",
+    "options": [
+      "Automated Information",
+      "Artificial Intelligence",
+      "Advanced Internet",
+      "Automatic Integration"
+    ],
+    "answer": "Artificial Intelligence"
+  },
+  {
+    "question": "Which SQL command is used to retrieve data?",
+    "options": ["INSERT", "UPDATE", "SELECT", "DELETE"],
+    "answer": "SELECT"
+  },
+  {
+    "question": "Which machine learning algorithm is used for classification?",
+    "options": [
+      "K-Nearest Neighbors",
+      "Linear Regression",
+      "K-Means",
+      "Apriori"
+    ],
+    "answer": "K-Nearest Neighbors"
+  }
+]
